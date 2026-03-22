@@ -1,4 +1,3 @@
-
 	#main {
 		background-color: _palette(bg);
 		position: relative;
@@ -148,5 +147,4 @@
 		@include breakpoint('<=xsmall') {
 			width: 100%;
 		}
-
 	}

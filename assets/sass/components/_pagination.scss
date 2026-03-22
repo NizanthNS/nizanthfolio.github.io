@@ -1,4 +1,3 @@
-
 	.pagination {
 		@include vendor('display', 'inline-flex');
 		@include vendor('user-select', 'none');
@@ -100,6 +99,5 @@
 			}
 		}
 	}
-
 
 	@include color-pagination;

@@ -24,5 +24,4 @@
 		@include breakpoint('<=xxsmall') {
 			@include html-grid(1.5rem, 'xxsmall');
 		}
-
 	}

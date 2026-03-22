@@ -1,4 +1,3 @@
-
 	form {
 		margin: 0 0 _size(element-margin) 0;
 
@@ -282,6 +281,5 @@
 			color: _palette($p, fg-light) !important;
 		}
 	}
-
 
 	@include color-form;

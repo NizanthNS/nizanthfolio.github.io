@@ -107,7 +107,6 @@ input, select, textarea {
 			transition: none !important;
 		}
 
-
 	html {
 		font-size: 16pt;
 	}
@@ -314,8 +313,6 @@ input, select, textarea {
 	hr {
 		border-bottom-color: #eeeeee;
 	}
-
-/* Row */
 
 	.row {
 		display: flex;
@@ -2028,8 +2025,6 @@ input, select, textarea {
 
 		}
 
-/* Box */
-
 	.box {
 		border: solid 2px;
 		margin-bottom: 2rem;
@@ -2051,7 +2046,6 @@ input, select, textarea {
 	.box {
 		border-color: #eeeeee;
 	}
-
 
 	input[type="submit"],
 	input[type="reset"],
@@ -2228,7 +2222,6 @@ input, select, textarea {
 			.button.primary:hover {
 				background-color: #18bfef;
 			}
-
 
 	form {
 		margin: 0 0 2rem 0;
@@ -2540,7 +2533,6 @@ input, select, textarea {
 		color: #909498 !important;
 	}
 
-
 	.icon {
 		text-decoration: none;
 		border-bottom: none;
@@ -2575,7 +2567,6 @@ input, select, textarea {
 		.icon.brands:before {
 			font-family: 'Font Awesome 5 Brands';
 		}
-
 
 	.image {
 		border: 0;
@@ -2664,7 +2655,6 @@ input, select, textarea {
 			-ms-transform: scale(1.05);
 			transform: scale(1.05);
 		}
-
 
 	ul.actions {
 		display: -moz-flex;
@@ -2786,7 +2776,6 @@ input, select, textarea {
 
 		}
 
-
 	ul.icons {
 		cursor: default;
 		list-style: none;
@@ -2820,7 +2809,6 @@ input, select, textarea {
 			transition: color 0.2s ease-in-out, background-color 0.2s ease-in-out, border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
 			font-size: 1rem;
 		}
-
 
 	ol {
 		list-style: decimal;
@@ -2886,7 +2874,6 @@ input, select, textarea {
 	ul.icons.alt li a.icon:hover:before {
 		box-shadow: inset 0 0 0 2px #18bfef;
 	}
-
 
 	section.special, article.special {
 		text-align: center;
@@ -2985,7 +2972,6 @@ input, select, textarea {
 		border-top-color: #eeeeee;
 	}
 
-
 	.table-wrapper {
 		-webkit-overflow-scrolling: touch;
 		overflow-x: auto;
@@ -3082,8 +3068,6 @@ input, select, textarea {
 	table.alt tbody tr td {
 		border-color: #eeeeee;
 	}
-
-/* Pagination */
 
 	.pagination {
 		display: -moz-inline-flex;
@@ -3199,8 +3183,6 @@ input, select, textarea {
 		color: #eeeeee;
 	}
 
-/* Wrapper */
-
 	#wrapper {
 		-moz-transition: opacity 0.5s ease;
 		-webkit-transition: opacity 0.5s ease;
@@ -3264,7 +3246,6 @@ input, select, textarea {
 			}
 
 		}
-
 
 	#intro {
 		color: #ffffff;
@@ -3473,8 +3454,6 @@ input, select, textarea {
 
 		}
 
-/* Header */
-
 	#header {
 		color: #ffffff;
 		-moz-align-items: center;
@@ -3585,7 +3564,6 @@ input, select, textarea {
 				}
 
 		}
-
 
 	#nav {
 		color: #ffffff;
@@ -3734,7 +3712,6 @@ input, select, textarea {
 			}
 
 		}
-
 
 	#main {
 		background-color: #ffffff;
@@ -3925,7 +3902,6 @@ input, select, textarea {
 			}
 
 		}
-
 
 	#footer {
 		color: #717981;
@@ -4462,8 +4438,6 @@ input, select, textarea {
 				}
 
 		}
-
-/* Nav Panel */
 
 	#navPanelToggle {
 		text-decoration: none;

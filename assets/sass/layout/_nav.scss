@@ -1,4 +1,3 @@
-
 	#nav {
 		@include color-list(invert);
 		@include color-typography(invert);
@@ -75,5 +74,4 @@
 		@include breakpoint('<=medium') {
 			display: none;
 		}
-
 	}

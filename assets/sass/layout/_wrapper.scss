@@ -1,4 +1,3 @@
-
 	#wrapper {
 		@include vendor('transition', 'opacity #{_duration(menu)} ease');
 		position: relative;
@@ -54,5 +53,4 @@
 				background-size:	auto,								auto,														auto 175%;
 			}
 		}
-
 	}
